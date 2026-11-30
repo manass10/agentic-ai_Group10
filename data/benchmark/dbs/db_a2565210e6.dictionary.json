@@ -1,0 +1,116 @@
+{
+  "tables": {
+    "products": {
+      "description": "Product catalog.",
+      "coverage": "All products currently listed.",
+      "columns": {
+        "product_id": {
+          "description": "Product identifier",
+          "unit": null
+        },
+        "product_name": {
+          "description": "Product name",
+          "unit": null
+        },
+        "category": {
+          "description": "Catalog category",
+          "unit": null
+        },
+        "unit_price": {
+          "description": "Current list price",
+          "unit": "USD"
+        },
+        "supplier": {
+          "description": "Supplier the product is sourced from",
+          "unit": null
+        }
+      }
+    },
+    "customers": {
+      "description": "Registered customer accounts.",
+      "coverage": "All accounts registered to date.",
+      "columns": {
+        "customer_id": {
+          "description": "Customer identifier",
+          "unit": null
+        },
+        "city": {
+          "description": "Shipping city",
+          "unit": null
+        },
+        "state": {
+          "description": "Shipping state (US postal code)",
+          "unit": null
+        },
+        "joined_date": {
+          "description": "Date the account was registered",
+          "unit": null
+        },
+        "loyalty_member": {
+          "description": "1 if enrolled in the loyalty program, else 0",
+          "unit": null
+        },
+        "birth_year": {
+          "description": "Customer's year of birth",
+          "unit": null
+        }
+      }
+    },
+    "orders": {
+      "description": "Customer orders.",
+      "coverage": "Orders placed from 2024-01-01 to 2025-12-31.",
+      "columns": {
+        "order_id": {
+          "description": "Order identifier",
+          "unit": null
+        },
+        "customer_id": {
+          "description": "Ordering customer",
+          "unit": null
+        },
+        "order_date": {
+          "description": "Date the order was placed",
+          "unit": null
+        },
+        "channel": {
+          "description": "web or app",
+          "unit": null
+        },
+        "shipping_cost": {
+          "description": "Shipping fee charged to the customer",
+          "unit": "USD"
+        },
+        "status": {
+          "description": "delivered, returned, or cancelled",
+          "unit": null
+        }
+      }
+    },
+    "order_items": {
+      "description": "Line items of each order.",
+      "coverage": "Line items of all orders in orders.",
+      "columns": {
+        "order_item_id": {
+          "description": "Line identifier",
+          "unit": null
+        },
+        "order_id": {
+          "description": "Order (see orders)",
+          "unit": null
+        },
+        "product_id": {
+          "description": "Product (see products)",
+          "unit": null
+        },
+        "quantity": {
+          "description": "Units ordered",
+          "unit": null
+        },
+        "unit_price_paid": {
+          "description": "Price per unit paid on this order",
+          "unit": "USD"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "tables": {
+    "patients": {
+      "description": "Registered patients.",
+      "coverage": "All patients registered since 2018.",
+      "columns": {
+        "patient_id": {
+          "description": "Patient identifier",
+          "unit": null
+        },
+        "sex": {
+          "description": "Sex recorded at registration",
+          "unit": null
+        },
+        "birth_year": {
+          "description": "Year of birth",
+          "unit": null
+        },
+        "city": {
+          "description": "City of residence",
+          "unit": null
+        },
+        "insurance_type": {
+          "description": "private, public, or self_pay",
+          "unit": null
+        },
+        "registered_date": {
+          "description": "Date the patient registered with the clinic",
+          "unit": null
+        },
+        "distance_km": {
+          "description": "Road distance from home address to the clinic",
+          "unit": "km"
+        }
+      }
+    },
+    "doctors": {
+      "description": "Clinic physicians.",
+      "coverage": "All current physicians.",
+      "columns": {
+        "doctor_id": {
+          "description": "Doctor identifier",
+          "unit": null
+        },
+        "doctor_name": {
+          "description": "Doctor's name",
+          "unit": null
+        },
+        "specialty": {
+          "description": "Medical specialty",
+          "unit": null
+        },
+        "years_experience": {
+          "description": "Years in practice",
+          "unit": "years"
+        }
+      }
+    },
+    "appointments": {
+      "description": "Scheduled appointments.",
+      "coverage": "Appointments scheduled from 2024-01-01 to 2025-12-31.",
+      "columns": {
+        "appointment_id": {
+          "description": "Appointment identifier",
+          "unit": null
+        },
+        "patient_id": {
+          "description": "Patient (see patients)",
+          "unit": null
+        },
+        "doctor_id": {
+          "description": "Doctor (see doctors)",
+          "unit": null
+        },
+        "appointment_date": {
+          "description": "Scheduled date",
+          "unit": null
+        },
+        "visit_type": {
+          "description": "checkup, follow_up, or urgent",
+          "unit": null
+        },
+        "status": {
+          "description": "completed, no_show, or cancelled",
+          "unit": null
+        },
+        "duration_minutes": {
+          "description": "Length of the visit; 0 if it did not take place",
+          "unit": "minutes"
+        },
+        "fee": {
+          "description": "Fee billed for the visit type",
+          "unit": "USD"
+        }
+      }
+    },
+    "prescriptions": {
+      "description": "Prescriptions written during completed appointments.",
+      "coverage": "Prescriptions for appointments in appointments.",
+      "columns": {
+        "prescription_id": {
+          "description": "Prescription identifier",
+          "unit": null
+        },
+        "appointment_id": {
+          "description": "Appointment (see appointments)",
+          "unit": null
+        },
+        "drug_name": {
+          "description": "Generic drug name",
+          "unit": null
+        },
+        "days_supply": {
+          "description": "Days of medication supplied",
+          "unit": "days"
+        }
+      }
+    }
+  }
+}

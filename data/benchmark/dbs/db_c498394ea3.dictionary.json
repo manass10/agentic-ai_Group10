@@ -1,0 +1,120 @@
+{
+  "tables": {
+    "plans": {
+      "description": "Subscription plans currently offered.",
+      "coverage": "All current plans.",
+      "columns": {
+        "plan_id": {
+          "description": "Plan identifier",
+          "unit": null
+        },
+        "plan_name": {
+          "description": "Plan name",
+          "unit": null
+        },
+        "monthly_price": {
+          "description": "List price charged per month",
+          "unit": "USD"
+        }
+      }
+    },
+    "customers": {
+      "description": "One row per customer account.",
+      "coverage": "All accounts created to date.",
+      "columns": {
+        "customer_id": {
+          "description": "Customer identifier",
+          "unit": null
+        },
+        "full_name": {
+          "description": "Account holder name",
+          "unit": null
+        },
+        "country": {
+          "description": "Billing country",
+          "unit": null
+        },
+        "signup_date": {
+          "description": "Date the account was created",
+          "unit": null
+        },
+        "plan_id": {
+          "description": "Current plan (see plans)",
+          "unit": null
+        },
+        "is_active": {
+          "description": "1 if the subscription is currently active, 0 if cancelled",
+          "unit": null
+        },
+        "referral_code_used": {
+          "description": "1 if a referral code was entered at signup, else 0",
+          "unit": null
+        },
+        "nps_rating": {
+          "description": "Answer to the annual NPS survey (0-10); NULL if the customer did not respond",
+          "unit": null
+        }
+      }
+    },
+    "invoices": {
+      "description": "Monthly invoices issued to customers.",
+      "coverage": "Invoices issued from 2024-01-01 to 2025-12-31.",
+      "columns": {
+        "invoice_id": {
+          "description": "Invoice identifier",
+          "unit": null
+        },
+        "customer_id": {
+          "description": "Billed customer",
+          "unit": null
+        },
+        "invoice_date": {
+          "description": "Date the invoice was issued",
+          "unit": null
+        },
+        "amount": {
+          "description": "Amount billed on the invoice",
+          "unit": "USD"
+        },
+        "status": {
+          "description": "Payment outcome: paid, failed, or refunded",
+          "unit": null
+        },
+        "payment_method": {
+          "description": "card, paypal, or bank_transfer",
+          "unit": null
+        }
+      }
+    },
+    "support_tickets": {
+      "description": "Customer support tickets.",
+      "coverage": "Tickets opened from 2024-01-01 to 2025-12-31.",
+      "columns": {
+        "ticket_id": {
+          "description": "Ticket identifier",
+          "unit": null
+        },
+        "customer_id": {
+          "description": "Customer who opened it",
+          "unit": null
+        },
+        "opened_date": {
+          "description": "Date the ticket was opened",
+          "unit": null
+        },
+        "category": {
+          "description": "technical, billing, account, or cancellation",
+          "unit": null
+        },
+        "resolution_hours": {
+          "description": "Hours from opening to resolution",
+          "unit": "hours"
+        },
+        "csat_score": {
+          "description": "Post-ticket satisfaction rating, 1 (worst) to 5 (best)",
+          "unit": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "run_name": "sample_stub_smoke",
+  "model_name": "stub-naive",
+  "split": "test",
+  "config_hash": "f75cb46fedd1",
+  "git_commit": null,
+  "harness_version": "0.1.0",
+  "created_at": "2026-11-20T16:53:52+00:00",
+  "conditions": [
+    "A",
+    "B",
+    "C1",
+    "C2"
+  ],
+  "trials": 1,
+  "n_tasks": 24,
+  "task_ids": [
+    "subscriptions.p03.fixed",
+    "subscriptions.p06.trap",
+    "subscriptions.p06.fixed",
+    "subscriptions.m02",
+    "subscriptions.m05",
+    "hr.b06",
+    "hr.b06.col",
+    "hr.p01.trap",
+    "hr.p01.fixed",
+    "retail.b08.rec",
+    "retail.b09",
+    "retail.b10.rec",
+    "retail.b12.rec",
+    "clinic.b04.col",
+    "clinic.b11.col",
+    "clinic.p06.trap",
+    "clinic.m03",
+    "clinic.m06",
+    "university.b02",
+    "university.b02.col",
+    "university.b05",
+    "university.b05.rec",
+    "university.p07.trap",
+    "university.p07.fixed"
+  ],
+  "model": {
+    "name": "stub-naive",
+    "backend": "stub",
+    "policy": "naive",
+    "decoding": {
+      "temperature": 0.0,
+      "seed": 1234,
+      "num_predict": 1024,
+      "num_ctx": 16384
+    }
+  },
+  "limits": {
+    "env_tool_calls_per_attempt": 12,
+    "max_revisions": 2,
+    "max_nudges": 2,
+    "sql_timeout_s": 5,
+    "max_result_rows": 50,
+    "episode_time_limit_s": 180,
+    "recursion_limit": 200
+  },
+  "server_version": "stub",
+  "python": "3.12.3",
+  "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39"
+}

@@ -1,0 +1,20 @@
+# Settings held fixed across all conditions and models.
+limits:
+  env_tool_calls_per_attempt: 12   # list_tables / describe_table / get_data_dictionary / run_sql
+  max_revisions: 2                 # review-triggered revision rounds
+  max_nudges: 2                    # reminders when the model replies without a tool call
+  sql_timeout_s: 5
+  max_result_rows: 50
+  episode_time_limit_s: 180        # checked before each agent model call
+  recursion_limit: 200             # LangGraph step limit (safety net)
+
+decoding:
+  temperature: 0.0                 # greedy
+  seed: 1234
+  num_predict: 1024                # max new tokens per call
+  num_ctx: 16384                   # context window; Ollama's default is far smaller and truncates silently
+
+ollama:
+  host_env: OLLAMA_HOST            # environment variable holding the server URL
+  default_host: http://localhost:11434
+  request_timeout_s: 300

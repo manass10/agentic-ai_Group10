@@ -1,0 +1,82 @@
+{
+  "tables": {
+    "books": {
+      "description": "Library catalog.",
+      "coverage": "All catalogued books.",
+      "columns": {
+        "book_id": {
+          "description": "Book identifier",
+          "unit": null
+        },
+        "title": {
+          "description": "Title",
+          "unit": null
+        },
+        "genre": {
+          "description": "Genre",
+          "unit": null
+        },
+        "publication_year": {
+          "description": "Year published",
+          "unit": null
+        },
+        "price": {
+          "description": "Replacement cost",
+          "unit": "USD"
+        }
+      }
+    },
+    "members": {
+      "description": "Library members.",
+      "coverage": "All members.",
+      "columns": {
+        "member_id": {
+          "description": "Member identifier",
+          "unit": null
+        },
+        "joined_date": {
+          "description": "Date joined",
+          "unit": null
+        },
+        "membership_type": {
+          "description": "standard or premium",
+          "unit": null
+        },
+        "birth_year": {
+          "description": "Year of birth",
+          "unit": null
+        }
+      }
+    },
+    "loans": {
+      "description": "Book loans.",
+      "coverage": "Loans from 2024-01-01 to 2025-12-31.",
+      "columns": {
+        "loan_id": {
+          "description": "Loan identifier",
+          "unit": null
+        },
+        "book_id": {
+          "description": "Book",
+          "unit": null
+        },
+        "member_id": {
+          "description": "Member",
+          "unit": null
+        },
+        "loan_date": {
+          "description": "Date borrowed",
+          "unit": null
+        },
+        "return_date": {
+          "description": "Date returned; NULL if not returned",
+          "unit": null
+        },
+        "late_fee": {
+          "description": "Late fee charged",
+          "unit": "USD"
+        }
+      }
+    }
+  }
+}

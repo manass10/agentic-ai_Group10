@@ -1,0 +1,116 @@
+{
+  "tables": {
+    "students": {
+      "description": "Undergraduate students.",
+      "coverage": "Students who enrolled 2021-2025.",
+      "columns": {
+        "student_id": {
+          "description": "Student identifier",
+          "unit": null
+        },
+        "program": {
+          "description": "Degree program",
+          "unit": null
+        },
+        "enrollment_year": {
+          "description": "Year the student first enrolled",
+          "unit": null
+        },
+        "residency": {
+          "description": "in_state, out_of_state, or international",
+          "unit": null
+        },
+        "scholarship_amount": {
+          "description": "Annual scholarship awarded; 0 if none",
+          "unit": "USD"
+        }
+      }
+    },
+    "instructors": {
+      "description": "Teaching staff.",
+      "coverage": "Current teaching staff.",
+      "columns": {
+        "instructor_id": {
+          "description": "Instructor identifier",
+          "unit": null
+        },
+        "instructor_name": {
+          "description": "Name",
+          "unit": null
+        },
+        "department": {
+          "description": "Home department",
+          "unit": null
+        },
+        "academic_rank": {
+          "description": "Lecturer, Assistant/Associate Professor, or Professor",
+          "unit": null
+        }
+      }
+    },
+    "courses": {
+      "description": "Courses offered.",
+      "coverage": "All courses in the current catalog.",
+      "columns": {
+        "course_id": {
+          "description": "Course identifier",
+          "unit": null
+        },
+        "course_code": {
+          "description": "Catalog code",
+          "unit": null
+        },
+        "title": {
+          "description": "Course title",
+          "unit": null
+        },
+        "department": {
+          "description": "Offering department",
+          "unit": null
+        },
+        "credits": {
+          "description": "Credit hours",
+          "unit": null
+        },
+        "instructor_id": {
+          "description": "Instructor (see instructors)",
+          "unit": null
+        }
+      }
+    },
+    "enrollments": {
+      "description": "Course enrollments by term.",
+      "coverage": "Terms 2024-Spring, 2024-Fall, 2025-Spring and 2025-Fall.",
+      "columns": {
+        "enrollment_id": {
+          "description": "Enrollment identifier",
+          "unit": null
+        },
+        "student_id": {
+          "description": "Student (see students)",
+          "unit": null
+        },
+        "course_id": {
+          "description": "Course (see courses)",
+          "unit": null
+        },
+        "term": {
+          "description": "Term, e.g. 2025-Fall",
+          "unit": null
+        },
+        "grade_points": {
+          "description": "Grade on a 0-4 scale; NULL if withdrawn",
+          "unit": null
+        },
+        "status": {
+          "description": "completed or withdrawn",
+          "unit": null
+        },
+        "course_eval_score": {
+          "description": "End-of-term course evaluation (1-5); NULL if not submitted",
+          "unit": null
+        }
+      }
+    }
+  }
+}

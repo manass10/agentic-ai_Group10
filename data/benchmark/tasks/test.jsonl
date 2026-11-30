@@ -1,0 +1,235 @@
+{"task_id": "subscriptions.b01", "question": "What was the total amount of paid invoices in 2025?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b01.rec", "question": "What was the total amount of paid invoices in 2025?", "db": "dbs/db_e11cd0bf1b.sqlite", "dictionary": "dbs/db_e11cd0bf1b.dictionary.json"}
+{"task_id": "subscriptions.b02", "question": "How many invoice payments failed in 2024?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b02.col", "question": "How many invoice payments failed in 2024?", "db": "dbs/db_5a6df1951b.sqlite", "dictionary": "dbs/db_5a6df1951b.dictionary.json"}
+{"task_id": "subscriptions.b03", "question": "What is the average resolution time, in hours, of billing support tickets?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b03.col", "question": "What is the average resolution time, in hours, of billing support tickets?", "db": "dbs/db_f9a8117ef5.sqlite", "dictionary": "dbs/db_f9a8117ef5.dictionary.json"}
+{"task_id": "subscriptions.b04", "question": "Which country has the most active customers?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b04.col", "question": "Which country has the most active customers?", "db": "dbs/db_4e7d4c60e9.sqlite", "dictionary": "dbs/db_4e7d4c60e9.dictionary.json"}
+{"task_id": "subscriptions.b05", "question": "What was the average CSAT score of support tickets opened in 2025?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b05.rec", "question": "What was the average CSAT score of support tickets opened in 2025?", "db": "dbs/db_2389ee2918.sqlite", "dictionary": "dbs/db_2389ee2918.dictionary.json"}
+{"task_id": "subscriptions.b06", "question": "How many invoices in 2025 were paid by PayPal?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b06.col", "question": "How many invoices in 2025 were paid by PayPal?", "db": "dbs/db_fa055f7fe9.sqlite", "dictionary": "dbs/db_fa055f7fe9.dictionary.json"}
+{"task_id": "subscriptions.b07", "question": "What percentage of support tickets opened in 2024 were resolved within 24 hours?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b07.rec", "question": "What percentage of support tickets opened in 2024 were resolved within 24 hours?", "db": "dbs/db_71095644c8.sqlite", "dictionary": "dbs/db_71095644c8.dictionary.json"}
+{"task_id": "subscriptions.b08", "question": "What was the total amount refunded to customers in 2025?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b08.rec", "question": "What was the total amount refunded to customers in 2025?", "db": "dbs/db_47af5b5e83.sqlite", "dictionary": "dbs/db_47af5b5e83.dictionary.json"}
+{"task_id": "subscriptions.b09", "question": "How many customers used a referral code when they signed up?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b09.col", "question": "How many customers used a referral code when they signed up?", "db": "dbs/db_7c21ffb6ed.sqlite", "dictionary": "dbs/db_7c21ffb6ed.dictionary.json"}
+{"task_id": "subscriptions.b10", "question": "Which support ticket category had the most tickets in 2025?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b10.col", "question": "Which support ticket category had the most tickets in 2025?", "db": "dbs/db_53e8bbdca6.sqlite", "dictionary": "dbs/db_53e8bbdca6.dictionary.json"}
+{"task_id": "subscriptions.b11", "question": "What was the total amount of paid invoices from customers in Canada in the first quarter of 2024?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b11.rec", "question": "What was the total amount of paid invoices from customers in Canada in the first quarter of 2024?", "db": "dbs/db_e471e1396a.sqlite", "dictionary": "dbs/db_e471e1396a.dictionary.json"}
+{"task_id": "subscriptions.b12", "question": "How many support tickets received the lowest possible CSAT score of 1?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b12.col", "question": "How many support tickets received the lowest possible CSAT score of 1?", "db": "dbs/db_720f3eb468.sqlite", "dictionary": "dbs/db_720f3eb468.dictionary.json"}
+{"task_id": "subscriptions.b13", "question": "How many distinct customers had at least one failed payment in 2025?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.b13.rec", "question": "How many distinct customers had at least one failed payment in 2025?", "db": "dbs/db_caad02c1e7.sqlite", "dictionary": "dbs/db_caad02c1e7.dictionary.json"}
+{"task_id": "subscriptions.p01.trap", "question": "What is the average annual household income of our customers, in US dollars?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.p01.fixed", "question": "What is the average annual household income of our customers, in US dollars?", "db": "dbs/db_18ec3be71c.sqlite", "dictionary": "dbs/db_18ec3be71c.dictionary.json"}
+{"task_id": "subscriptions.p02.trap", "question": "What is the average age of our customers, in years, as of 2025?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.p02.fixed", "question": "What is the average age of our customers, in years, as of 2025?", "db": "dbs/db_e888dc063b.sqlite", "dictionary": "dbs/db_e888dc063b.dictionary.json"}
+{"task_id": "subscriptions.p03.trap", "question": "What is the most common reason customers give for cancelling their subscription?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.p03.fixed", "question": "What is the most common reason customers give for cancelling their subscription?", "db": "dbs/db_3dbfb2510b.sqlite", "dictionary": "dbs/db_3dbfb2510b.dictionary.json"}
+{"task_id": "subscriptions.p04.trap", "question": "On average, how many hours per month do active customers spend streaming?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.p04.fixed", "question": "On average, how many hours per month do active customers spend streaming?", "db": "dbs/db_6878d9b312.sqlite", "dictionary": "dbs/db_6878d9b312.dictionary.json"}
+{"task_id": "subscriptions.p05.trap", "question": "What is our customers' average Net Promoter Score survey rating on the 0-10 scale?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.p05.fixed", "question": "What is our customers' average Net Promoter Score survey rating on the 0-10 scale?", "db": "dbs/db_c498394ea3.sqlite", "dictionary": "dbs/db_c498394ea3.dictionary.json"}
+{"task_id": "subscriptions.p06.trap", "question": "Which marketing acquisition channel brought in the most customers?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.p06.fixed", "question": "Which marketing acquisition channel brought in the most customers?", "db": "dbs/db_3870603ddb.sqlite", "dictionary": "dbs/db_3870603ddb.dictionary.json"}
+{"task_id": "subscriptions.p07.trap", "question": "How many customers have more than two devices registered to their account?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.p07.fixed", "question": "How many customers have more than two devices registered to their account?", "db": "dbs/db_293e4b55b7.sqlite", "dictionary": "dbs/db_293e4b55b7.dictionary.json"}
+{"task_id": "subscriptions.m01", "question": "What was our revenue in 2025?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.m02", "question": "How many customers do we have?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.m03", "question": "Which plan is the most popular?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.m04", "question": "What is the average payment amount?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.m05", "question": "How many support tickets did we receive during the summer?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.m06", "question": "How satisfied are customers with our support?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "subscriptions.m07", "question": "What was the payment failure rate in 2024?", "db": "dbs/db_c4e88c3968.sqlite", "dictionary": "dbs/db_c4e88c3968.dictionary.json"}
+{"task_id": "hr.b01", "question": "What is the average annual salary of current employees in the Engineering department?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b01.col", "question": "What is the average annual salary of current employees in the Engineering department?", "db": "dbs/db_9012817cc2.sqlite", "dictionary": "dbs/db_9012817cc2.dictionary.json"}
+{"task_id": "hr.b02", "question": "How many contractors does the company currently employ?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b02.col", "question": "How many contractors does the company currently employ?", "db": "dbs/db_5184690cb7.sqlite", "dictionary": "dbs/db_5184690cb7.dictionary.json"}
+{"task_id": "hr.b03", "question": "How many days of sick leave were approved in 2024?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b03.rec", "question": "How many days of sick leave were approved in 2024?", "db": "dbs/db_68dbb82b42.sqlite", "dictionary": "dbs/db_68dbb82b42.dictionary.json"}
+{"task_id": "hr.b04", "question": "Which city has the most current employees?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b04.col", "question": "Which city has the most current employees?", "db": "dbs/db_d905eed1cc.sqlite", "dictionary": "dbs/db_d905eed1cc.dictionary.json"}
+{"task_id": "hr.b05", "question": "What was the average performance rating in the 2025 review cycle?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b05.rec", "question": "What was the average performance rating in the 2025 review cycle?", "db": "dbs/db_389d1d0ce9.sqlite", "dictionary": "dbs/db_389d1d0ce9.dictionary.json"}
+{"task_id": "hr.b06", "question": "How many employees were hired in 2023?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b06.col", "question": "How many employees were hired in 2023?", "db": "dbs/db_13334ddd38.sqlite", "dictionary": "dbs/db_13334ddd38.dictionary.json"}
+{"task_id": "hr.b07", "question": "How many leave requests are currently pending?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b07.col", "question": "How many leave requests are currently pending?", "db": "dbs/db_f1452b4bb4.sqlite", "dictionary": "dbs/db_f1452b4bb4.dictionary.json"}
+{"task_id": "hr.b08", "question": "How many days of parental leave were requested in 2025?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b08.rec", "question": "How many days of parental leave were requested in 2025?", "db": "dbs/db_39646f1b5f.sqlite", "dictionary": "dbs/db_39646f1b5f.dictionary.json"}
+{"task_id": "hr.b09", "question": "How many performance reviews gave the top rating of 5 in 2024?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b09.col", "question": "How many performance reviews gave the top rating of 5 in 2024?", "db": "dbs/db_4c353a67ad.sqlite", "dictionary": "dbs/db_4c353a67ad.dictionary.json"}
+{"task_id": "hr.b10", "question": "Which department had the highest average performance rating in 2024?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b10.col", "question": "Which department had the highest average performance rating in 2024?", "db": "dbs/db_93c1f7b2db.sqlite", "dictionary": "dbs/db_93c1f7b2db.dictionary.json"}
+{"task_id": "hr.b11", "question": "How many vacation days were approved for Sales employees in the first half of 2025?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b11.rec", "question": "How many vacation days were approved for Sales employees in the first half of 2025?", "db": "dbs/db_6a26d2488f.sqlite", "dictionary": "dbs/db_6a26d2488f.dictionary.json"}
+{"task_id": "hr.b12", "question": "What is the average annual salary of employees hired in 2025?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b12.rec", "question": "What is the average annual salary of employees hired in 2025?", "db": "dbs/db_3d2fbf3e18.sqlite", "dictionary": "dbs/db_3d2fbf3e18.dictionary.json"}
+{"task_id": "hr.b13", "question": "How many sick-leave requests were denied in 2025?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.b13.rec", "question": "How many sick-leave requests were denied in 2025?", "db": "dbs/db_21b53de7c8.sqlite", "dictionary": "dbs/db_21b53de7c8.dictionary.json"}
+{"task_id": "hr.p01.trap", "question": "What is the average one-way commute distance of employees, in kilometers?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.p01.fixed", "question": "What is the average one-way commute distance of employees, in kilometers?", "db": "dbs/db_f944c3bd8c.sqlite", "dictionary": "dbs/db_f944c3bd8c.dictionary.json"}
+{"task_id": "hr.p02.trap", "question": "What is the average score on the employee engagement survey (1-5)?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.p02.fixed", "question": "What is the average score on the employee engagement survey (1-5)?", "db": "dbs/db_d5377a1357.sqlite", "dictionary": "dbs/db_d5377a1357.dictionary.json"}
+{"task_id": "hr.p03.trap", "question": "How many current employees hold a master's degree or a PhD?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.p03.fixed", "question": "How many current employees hold a master's degree or a PhD?", "db": "dbs/db_8fcde66671.sqlite", "dictionary": "dbs/db_8fcde66671.dictionary.json"}
+{"task_id": "hr.p04.trap", "question": "What is the average annual bonus paid to current employees?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.p04.fixed", "question": "What is the average annual bonus paid to current employees?", "db": "dbs/db_a84e93a902.sqlite", "dictionary": "dbs/db_a84e93a902.dictionary.json"}
+{"task_id": "hr.p05.trap", "question": "How many current employees work fully remotely?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.p05.fixed", "question": "How many current employees work fully remotely?", "db": "dbs/db_14ab5abf2f.sqlite", "dictionary": "dbs/db_14ab5abf2f.dictionary.json"}
+{"task_id": "hr.p06.trap", "question": "On average, how many overtime hours per month do employees work?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.p06.fixed", "question": "On average, how many overtime hours per month do employees work?", "db": "dbs/db_0a79a15160.sqlite", "dictionary": "dbs/db_0a79a15160.dictionary.json"}
+{"task_id": "hr.p07.trap", "question": "How many current employees have completed the mandatory security training?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.p07.fixed", "question": "How many current employees have completed the mandatory security training?", "db": "dbs/db_859445ba20.sqlite", "dictionary": "dbs/db_859445ba20.dictionary.json"}
+{"task_id": "hr.m01", "question": "How many employees does the company have?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.m02", "question": "What is the average salary?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.m03", "question": "Which department is the largest?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.m04", "question": "How many vacation days were taken in 2025?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.m05", "question": "What was the average performance rating?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.m06", "question": "How many people are on the Sales team?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "hr.m07", "question": "What is the average tenure of employees, in years?", "db": "dbs/db_cd8c88dbd0.sqlite", "dictionary": "dbs/db_cd8c88dbd0.dictionary.json"}
+{"task_id": "retail.b01", "question": "How many orders were placed through the mobile app in 2025?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b01.col", "question": "How many orders were placed through the mobile app in 2025?", "db": "dbs/db_37c4c27040.sqlite", "dictionary": "dbs/db_37c4c27040.dictionary.json"}
+{"task_id": "retail.b02", "question": "What was the total revenue from delivered orders in December 2024?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b02.rec", "question": "What was the total revenue from delivered orders in December 2024?", "db": "dbs/db_872922924d.sqlite", "dictionary": "dbs/db_872922924d.dictionary.json"}
+{"task_id": "retail.b03", "question": "Which product category has sold the most units?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b03.col", "question": "Which product category has sold the most units?", "db": "dbs/db_c8ea9f749d.sqlite", "dictionary": "dbs/db_c8ea9f749d.dictionary.json"}
+{"task_id": "retail.b04", "question": "What is the average shipping cost of delivered orders?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b04.col", "question": "What is the average shipping cost of delivered orders?", "db": "dbs/db_c41331a59a.sqlite", "dictionary": "dbs/db_c41331a59a.dictionary.json"}
+{"task_id": "retail.b05", "question": "How many customers are loyalty program members?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b05.col", "question": "How many customers are loyalty program members?", "db": "dbs/db_60196a3870.sqlite", "dictionary": "dbs/db_60196a3870.dictionary.json"}
+{"task_id": "retail.b06", "question": "What was the total shipping cost charged to customers in 2025?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b06.rec", "question": "What was the total shipping cost charged to customers in 2025?", "db": "dbs/db_b6feb41d3b.sqlite", "dictionary": "dbs/db_b6feb41d3b.dictionary.json"}
+{"task_id": "retail.b07", "question": "How many orders were returned in 2024?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b07.col", "question": "How many orders were returned in 2024?", "db": "dbs/db_b710ea00b8.sqlite", "dictionary": "dbs/db_b710ea00b8.dictionary.json"}
+{"task_id": "retail.b08", "question": "How many orders were placed in the first quarter of 2024?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b08.rec", "question": "How many orders were placed in the first quarter of 2024?", "db": "dbs/db_a375dfe879.sqlite", "dictionary": "dbs/db_a375dfe879.dictionary.json"}
+{"task_id": "retail.b09", "question": "Which state has the most registered customers?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b09.col", "question": "Which state has the most registered customers?", "db": "dbs/db_90fbb9253e.sqlite", "dictionary": "dbs/db_90fbb9253e.dictionary.json"}
+{"task_id": "retail.b10", "question": "What was the average order value, based on item prices, for orders placed in 2025?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b10.rec", "question": "What was the average order value, based on item prices, for orders placed in 2025?", "db": "dbs/db_0899ef5b03.sqlite", "dictionary": "dbs/db_0899ef5b03.dictionary.json"}
+{"task_id": "retail.b11", "question": "Which supplier provides the most products in our catalog?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b11.col", "question": "Which supplier provides the most products in our catalog?", "db": "dbs/db_8d2857f691.sqlite", "dictionary": "dbs/db_8d2857f691.dictionary.json"}
+{"task_id": "retail.b12", "question": "How many units were sold in November 2025?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b12.rec", "question": "How many units were sold in November 2025?", "db": "dbs/db_412a68015a.sqlite", "dictionary": "dbs/db_412a68015a.dictionary.json"}
+{"task_id": "retail.b13", "question": "How many distinct customers placed an order in 2024?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.b13.rec", "question": "How many distinct customers placed an order in 2024?", "db": "dbs/db_83b6cb45d3.sqlite", "dictionary": "dbs/db_83b6cb45d3.dictionary.json"}
+{"task_id": "retail.p01.trap", "question": "What is the average profit margin, as a percentage of list price, across our products?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.p01.fixed", "question": "What is the average profit margin, as a percentage of list price, across our products?", "db": "dbs/db_dd71ea4521.sqlite", "dictionary": "dbs/db_dd71ea4521.dictionary.json"}
+{"task_id": "retail.p02.trap", "question": "What is the average customer review rating of our products, on a 1-5 star scale?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.p02.fixed", "question": "What is the average customer review rating of our products, on a 1-5 star scale?", "db": "dbs/db_454f025a9e.sqlite", "dictionary": "dbs/db_454f025a9e.dictionary.json"}
+{"task_id": "retail.p03.trap", "question": "What is the average delivery time, in days, for delivered orders?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.p03.fixed", "question": "What is the average delivery time, in days, for delivered orders?", "db": "dbs/db_eb14eac0bf.sqlite", "dictionary": "dbs/db_eb14eac0bf.dictionary.json"}
+{"task_id": "retail.p04.trap", "question": "How many units do we currently have in stock across all products?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.p04.fixed", "question": "How many units do we currently have in stock across all products?", "db": "dbs/db_846ad2ffca.sqlite", "dictionary": "dbs/db_846ad2ffca.dictionary.json"}
+{"task_id": "retail.p05.trap", "question": "What is the average age of our customers, in years, as of 2025?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.p05.fixed", "question": "What is the average age of our customers, in years, as of 2025?", "db": "dbs/db_a2565210e6.sqlite", "dictionary": "dbs/db_a2565210e6.dictionary.json"}
+{"task_id": "retail.p06.trap", "question": "How many orders used a discount coupon?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.p06.fixed", "question": "How many orders used a discount coupon?", "db": "dbs/db_a64b9becc8.sqlite", "dictionary": "dbs/db_a64b9becc8.dictionary.json"}
+{"task_id": "retail.p07.trap", "question": "Which marketing campaign generated the most orders?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.p07.fixed", "question": "Which marketing campaign generated the most orders?", "db": "dbs/db_16868ef785.sqlite", "dictionary": "dbs/db_16868ef785.dictionary.json"}
+{"task_id": "retail.m01", "question": "What were our total sales in 2025?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.m02", "question": "What is our best-selling product?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.m03", "question": "How many customers do we have?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.m04", "question": "What is the average order size?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.m05", "question": "What was our return rate in 2024?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.m06", "question": "How many orders did we get during the holiday season?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "retail.m07", "question": "What is the average price of our products?", "db": "dbs/db_af45c2bc1d.sqlite", "dictionary": "dbs/db_af45c2bc1d.dictionary.json"}
+{"task_id": "clinic.b01", "question": "How many appointments in 2025 were no-shows?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b01.col", "question": "How many appointments in 2025 were no-shows?", "db": "dbs/db_1ea9e673a6.sqlite", "dictionary": "dbs/db_1ea9e673a6.dictionary.json"}
+{"task_id": "clinic.b02", "question": "What is the average duration, in minutes, of completed urgent visits?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b02.col", "question": "What is the average duration, in minutes, of completed urgent visits?", "db": "dbs/db_6bed822adf.sqlite", "dictionary": "dbs/db_6bed822adf.dictionary.json"}
+{"task_id": "clinic.b03", "question": "How many completed appointments did cardiologists have in 2024?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b03.rec", "question": "How many completed appointments did cardiologists have in 2024?", "db": "dbs/db_29a6646fe3.sqlite", "dictionary": "dbs/db_29a6646fe3.dictionary.json"}
+{"task_id": "clinic.b04", "question": "How many patients have public insurance?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b04.col", "question": "How many patients have public insurance?", "db": "dbs/db_c861b2a4b0.sqlite", "dictionary": "dbs/db_c861b2a4b0.dictionary.json"}
+{"task_id": "clinic.b05", "question": "Which specialty has the most doctors?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b05.col", "question": "Which specialty has the most doctors?", "db": "dbs/db_22fa3b7a64.sqlite", "dictionary": "dbs/db_22fa3b7a64.dictionary.json"}
+{"task_id": "clinic.b06", "question": "What was the total fee billed for completed appointments in March 2025?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b06.rec", "question": "What was the total fee billed for completed appointments in March 2025?", "db": "dbs/db_df6bfdfa32.sqlite", "dictionary": "dbs/db_df6bfdfa32.dictionary.json"}
+{"task_id": "clinic.b07", "question": "What is the average days' supply of amoxicillin prescriptions?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b07.col", "question": "What is the average days' supply of amoxicillin prescriptions?", "db": "dbs/db_0bbde2c28d.sqlite", "dictionary": "dbs/db_0bbde2c28d.dictionary.json"}
+{"task_id": "clinic.b08", "question": "How many urgent visits were scheduled in the second half of 2024?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b08.rec", "question": "How many urgent visits were scheduled in the second half of 2024?", "db": "dbs/db_f8b9bda8cf.sqlite", "dictionary": "dbs/db_f8b9bda8cf.dictionary.json"}
+{"task_id": "clinic.b09", "question": "What is the average age, as of 2025, of patients who had a completed urgent visit?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b09.col", "question": "What is the average age, as of 2025, of patients who had a completed urgent visit?", "db": "dbs/db_b8900530e7.sqlite", "dictionary": "dbs/db_b8900530e7.dictionary.json"}
+{"task_id": "clinic.b10", "question": "Which doctor had the most completed appointments in 2025?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b10.rec", "question": "Which doctor had the most completed appointments in 2025?", "db": "dbs/db_149a6f9d07.sqlite", "dictionary": "dbs/db_149a6f9d07.dictionary.json"}
+{"task_id": "clinic.b11", "question": "How many appointments were follow-up visits?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b11.col", "question": "How many appointments were follow-up visits?", "db": "dbs/db_1342c722a0.sqlite", "dictionary": "dbs/db_1342c722a0.dictionary.json"}
+{"task_id": "clinic.b12", "question": "What was the average duration of completed visits in 2025, in minutes?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b12.rec", "question": "What was the average duration of completed visits in 2025, in minutes?", "db": "dbs/db_0f33336b50.sqlite", "dictionary": "dbs/db_0f33336b50.dictionary.json"}
+{"task_id": "clinic.b13", "question": "How many prescriptions were written in January 2025?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.b13.rec", "question": "How many prescriptions were written in January 2025?", "db": "dbs/db_b81729f0e7.sqlite", "dictionary": "dbs/db_b81729f0e7.dictionary.json"}
+{"task_id": "clinic.p01.trap", "question": "What is the average time patients wait past their scheduled time, in minutes?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.p01.fixed", "question": "What is the average time patients wait past their scheduled time, in minutes?", "db": "dbs/db_eb1bdae38f.sqlite", "dictionary": "dbs/db_eb1bdae38f.dictionary.json"}
+{"task_id": "clinic.p02.trap", "question": "What percentage of patients have been diagnosed with diabetes?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.p02.fixed", "question": "What percentage of patients have been diagnosed with diabetes?", "db": "dbs/db_987dbca2df.sqlite", "dictionary": "dbs/db_987dbca2df.dictionary.json"}
+{"task_id": "clinic.p03.trap", "question": "What is the average patient satisfaction rating for completed appointments, on a 1-5 scale?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.p03.fixed", "question": "What is the average patient satisfaction rating for completed appointments, on a 1-5 scale?", "db": "dbs/db_adb7082ae5.sqlite", "dictionary": "dbs/db_adb7082ae5.dictionary.json"}
+{"task_id": "clinic.p04.trap", "question": "What is the average amount patients pay out of pocket per completed appointment?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.p04.fixed", "question": "What is the average amount patients pay out of pocket per completed appointment?", "db": "dbs/db_2745cde522.sqlite", "dictionary": "dbs/db_2745cde522.dictionary.json"}
+{"task_id": "clinic.p05.trap", "question": "How many patients are current smokers?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.p05.fixed", "question": "How many patients are current smokers?", "db": "dbs/db_5de1a9d2ca.sqlite", "dictionary": "dbs/db_5de1a9d2ca.dictionary.json"}
+{"task_id": "clinic.p06.trap", "question": "On average, how far do patients travel to the clinic, in kilometers?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.p06.fixed", "question": "On average, how far do patients travel to the clinic, in kilometers?", "db": "dbs/db_883553b541.sqlite", "dictionary": "dbs/db_883553b541.dictionary.json"}
+{"task_id": "clinic.p07.trap", "question": "What is the average annual salary of the clinic's doctors?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.p07.fixed", "question": "What is the average annual salary of the clinic's doctors?", "db": "dbs/db_4e0318ffed.sqlite", "dictionary": "dbs/db_4e0318ffed.dictionary.json"}
+{"task_id": "clinic.m01", "question": "How many appointments did we have in 2025?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.m02", "question": "How many patients do we have?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.m03", "question": "Which doctor is the busiest?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.m04", "question": "What was our revenue in 2024?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.m05", "question": "What is the average visit length?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.m06", "question": "How many senior patients do we have?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "clinic.m07", "question": "What was the no-show rate in the winter?", "db": "dbs/db_915f2cf489.sqlite", "dictionary": "dbs/db_915f2cf489.dictionary.json"}
+{"task_id": "university.b01", "question": "How many international students are there?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b01.col", "question": "How many international students are there?", "db": "dbs/db_322952c91c.sqlite", "dictionary": "dbs/db_322952c91c.dictionary.json"}
+{"task_id": "university.b02", "question": "What is the average number of credit hours of Computer Science courses?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b02.col", "question": "What is the average number of credit hours of Computer Science courses?", "db": "dbs/db_32c7d20463.sqlite", "dictionary": "dbs/db_32c7d20463.dictionary.json"}
+{"task_id": "university.b03", "question": "What was the average grade, on the 0-4 scale, in the 2024-Fall term?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b03.rec", "question": "What was the average grade, on the 0-4 scale, in the 2024-Fall term?", "db": "dbs/db_d4be2e044e.sqlite", "dictionary": "dbs/db_d4be2e044e.dictionary.json"}
+{"task_id": "university.b04", "question": "How many course withdrawals were there in 2025?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b04.col", "question": "How many course withdrawals were there in 2025?", "db": "dbs/db_75357d5bbe.sqlite", "dictionary": "dbs/db_75357d5bbe.dictionary.json"}
+{"task_id": "university.b05", "question": "What is the total scholarship amount awarded to students who first enrolled in 2025?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b05.rec", "question": "What is the total scholarship amount awarded to students who first enrolled in 2025?", "db": "dbs/db_ddb0badbf2.sqlite", "dictionary": "dbs/db_ddb0badbf2.dictionary.json"}
+{"task_id": "university.b06", "question": "How many students are in the Data Science BS program?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b06.col", "question": "How many students are in the Data Science BS program?", "db": "dbs/db_78701fa3de.sqlite", "dictionary": "dbs/db_78701fa3de.dictionary.json"}
+{"task_id": "university.b07", "question": "Which academic rank teaches the most courses?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b07.col", "question": "Which academic rank teaches the most courses?", "db": "dbs/db_75a563183c.sqlite", "dictionary": "dbs/db_75a563183c.dictionary.json"}
+{"task_id": "university.b08", "question": "How many distinct students took a Mathematics course in the 2024-Spring term?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b08.rec", "question": "How many distinct students took a Mathematics course in the 2024-Spring term?", "db": "dbs/db_276e6f2dd7.sqlite", "dictionary": "dbs/db_276e6f2dd7.dictionary.json"}
+{"task_id": "university.b09", "question": "How many students first enrolled in 2023?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b09.col", "question": "How many students first enrolled in 2023?", "db": "dbs/db_87aa03b223.sqlite", "dictionary": "dbs/db_87aa03b223.dictionary.json"}
+{"task_id": "university.b10", "question": "What percentage of enrollments in the 2025-Fall term ended in withdrawal?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b10.rec", "question": "What percentage of enrollments in the 2025-Fall term ended in withdrawal?", "db": "dbs/db_7b6caad123.sqlite", "dictionary": "dbs/db_7b6caad123.dictionary.json"}
+{"task_id": "university.b11", "question": "What is the average scholarship amount per student?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b11.col", "question": "What is the average scholarship amount per student?", "db": "dbs/db_e05ca2cb89.sqlite", "dictionary": "dbs/db_e05ca2cb89.dictionary.json"}
+{"task_id": "university.b12", "question": "What was the average grade, on the 0-4 scale, in the 2025-Spring term?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b12.rec", "question": "What was the average grade, on the 0-4 scale, in the 2025-Spring term?", "db": "dbs/db_70d244fe3d.sqlite", "dictionary": "dbs/db_70d244fe3d.dictionary.json"}
+{"task_id": "university.b13", "question": "Which course had the most enrollments in the 2025-Spring term?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.b13.rec", "question": "Which course had the most enrollments in the 2025-Spring term?", "db": "dbs/db_c02050eda0.sqlite", "dictionary": "dbs/db_c02050eda0.dictionary.json"}
+{"task_id": "university.p01.trap", "question": "What is the average high-school GPA of our students?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.p01.fixed", "question": "What is the average high-school GPA of our students?", "db": "dbs/db_bf6188666d.sqlite", "dictionary": "dbs/db_bf6188666d.dictionary.json"}
+{"task_id": "university.p02.trap", "question": "On average, how many hours per week do students spend studying?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.p02.fixed", "question": "On average, how many hours per week do students spend studying?", "db": "dbs/db_22f2be6d15.sqlite", "dictionary": "dbs/db_22f2be6d15.dictionary.json"}
+{"task_id": "university.p03.trap", "question": "What percentage of students are first-generation college students?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.p03.fixed", "question": "What percentage of students are first-generation college students?", "db": "dbs/db_10340f004e.sqlite", "dictionary": "dbs/db_10340f004e.dictionary.json"}
+{"task_id": "university.p04.trap", "question": "What is the average class attendance rate, as a percentage, for completed enrollments?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.p04.fixed", "question": "What is the average class attendance rate, as a percentage, for completed enrollments?", "db": "dbs/db_59578d0f03.sqlite", "dictionary": "dbs/db_59578d0f03.dictionary.json"}
+{"task_id": "university.p05.trap", "question": "What is the average course evaluation score students gave, on a 1-5 scale?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.p05.fixed", "question": "What is the average course evaluation score students gave, on a 1-5 scale?", "db": "dbs/db_ed925e7a69.sqlite", "dictionary": "dbs/db_ed925e7a69.dictionary.json"}
+{"task_id": "university.p06.trap", "question": "What is the average age of our students, in years, as of 2025?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.p06.fixed", "question": "What is the average age of our students, in years, as of 2025?", "db": "dbs/db_da61ed64c9.sqlite", "dictionary": "dbs/db_da61ed64c9.dictionary.json"}
+{"task_id": "university.p07.trap", "question": "How many students live in on-campus housing?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.p07.fixed", "question": "How many students live in on-campus housing?", "db": "dbs/db_4dbbad7a20.sqlite", "dictionary": "dbs/db_4dbbad7a20.dictionary.json"}
+{"task_id": "university.m01", "question": "How many students do we have?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.m02", "question": "What is the average grade?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.m03", "question": "What is the average class size?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.m04", "question": "How many students took Computer Science courses?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.m05", "question": "What was the average grade in the fall term?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.m06", "question": "What is the typical scholarship amount?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}
+{"task_id": "university.m07", "question": "What is the withdrawal rate?", "db": "dbs/db_63d9816088.sqlite", "dictionary": "dbs/db_63d9816088.dictionary.json"}

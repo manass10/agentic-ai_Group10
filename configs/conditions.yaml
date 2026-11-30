@@ -1,0 +1,6 @@
+# The single manipulated variable: the review strategy applied to submit_answer drafts.
+# Everything else (model, prompts, tools, limits, decoding, tasks) is identical.
+A:  {review: none,             description: "Baseline: draft is final"}
+B:  {review: self_review,      description: "One holistic LLM review call by the same model"}
+C1: {review: gate_tier1,       description: "Deterministic structural checks T1.1-T1.5"}
+C2: {review: gate_tier1_tier2, description: "Tier 1 plus per-concept evidence-sufficiency checks T2.1-T2.2"}

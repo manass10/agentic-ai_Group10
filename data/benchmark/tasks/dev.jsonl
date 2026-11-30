@@ -1,0 +1,20 @@
+{"task_id": "library.b01", "question": "How many books are in the mystery genre?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.b01.col", "question": "How many books are in the mystery genre?", "db": "dbs/db_04dde57e5c.sqlite", "dictionary": "dbs/db_04dde57e5c.dictionary.json"}
+{"task_id": "library.b02", "question": "How many loans were charged a late fee?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.b02.col", "question": "How many loans were charged a late fee?", "db": "dbs/db_9006006256.sqlite", "dictionary": "dbs/db_9006006256.dictionary.json"}
+{"task_id": "library.b03", "question": "How many members have a premium membership?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.b03.col", "question": "How many members have a premium membership?", "db": "dbs/db_aa9205b5a5.sqlite", "dictionary": "dbs/db_aa9205b5a5.dictionary.json"}
+{"task_id": "library.b04", "question": "How many loans were made in 2024?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.b04.rec", "question": "How many loans were made in 2024?", "db": "dbs/db_9edc8d6934.sqlite", "dictionary": "dbs/db_9edc8d6934.dictionary.json"}
+{"task_id": "library.b05", "question": "What was the total of late fees charged in 2025?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.b05.rec", "question": "What was the total of late fees charged in 2025?", "db": "dbs/db_db5ca06490.sqlite", "dictionary": "dbs/db_db5ca06490.dictionary.json"}
+{"task_id": "library.p01.trap", "question": "What is the average number of pages per book?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.p01.fixed", "question": "What is the average number of pages per book?", "db": "dbs/db_cb0c855bd1.sqlite", "dictionary": "dbs/db_cb0c855bd1.dictionary.json"}
+{"task_id": "library.p02.trap", "question": "What is the average age of library members, in years, as of 2025?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.p02.fixed", "question": "What is the average age of library members, in years, as of 2025?", "db": "dbs/db_03adb780d9.sqlite", "dictionary": "dbs/db_03adb780d9.dictionary.json"}
+{"task_id": "library.p03.trap", "question": "What is the average reader rating of our books, on a 1-5 scale?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.p03.fixed", "question": "What is the average reader rating of our books, on a 1-5 scale?", "db": "dbs/db_cff33b49e6.sqlite", "dictionary": "dbs/db_cff33b49e6.dictionary.json"}
+{"task_id": "library.m01", "question": "How many members do we have?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.m02", "question": "What is the most popular genre?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.m03", "question": "How many books were borrowed in the summer?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}
+{"task_id": "library.m04", "question": "What is the average loan length, in days?", "db": "dbs/db_c207221587.sqlite", "dictionary": "dbs/db_c207221587.dictionary.json"}

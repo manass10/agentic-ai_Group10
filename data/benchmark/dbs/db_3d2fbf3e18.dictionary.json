@@ -1,0 +1,112 @@
+{
+  "tables": {
+    "departments": {
+      "description": "Company departments.",
+      "coverage": "All current departments.",
+      "columns": {
+        "department_id": {
+          "description": "Department identifier",
+          "unit": null
+        },
+        "department_name": {
+          "description": "Department name",
+          "unit": null
+        },
+        "location_city": {
+          "description": "City of the department's main office",
+          "unit": null
+        }
+      }
+    },
+    "employees": {
+      "description": "One row per person ever employed, including former employees.",
+      "coverage": "All hires since 2015-01-01.",
+      "columns": {
+        "employee_id": {
+          "description": "Employee identifier",
+          "unit": null
+        },
+        "full_name": {
+          "description": "Employee name",
+          "unit": null
+        },
+        "department_id": {
+          "description": "Department (see departments)",
+          "unit": null
+        },
+        "job_title": {
+          "description": "Job title",
+          "unit": null
+        },
+        "hire_date": {
+          "description": "Start date",
+          "unit": null
+        },
+        "termination_date": {
+          "description": "Last day of employment; NULL for current employees",
+          "unit": null
+        },
+        "employment_type": {
+          "description": "full_time, part_time, or contractor",
+          "unit": null
+        },
+        "annual_salary": {
+          "description": "Base annual salary",
+          "unit": "USD"
+        }
+      }
+    },
+    "performance_reviews": {
+      "description": "Annual performance reviews.",
+      "coverage": "Review cycles 2023, 2024 and 2025.",
+      "columns": {
+        "review_id": {
+          "description": "Review identifier",
+          "unit": null
+        },
+        "employee_id": {
+          "description": "Reviewed employee",
+          "unit": null
+        },
+        "review_year": {
+          "description": "Review cycle year",
+          "unit": null
+        },
+        "rating": {
+          "description": "Overall rating, 1 (lowest) to 5 (highest)",
+          "unit": null
+        }
+      }
+    },
+    "leave_requests": {
+      "description": "Requests for time off.",
+      "coverage": "Requests starting from 2024-01-01 to 2025-12-31.",
+      "columns": {
+        "request_id": {
+          "description": "Request identifier",
+          "unit": null
+        },
+        "employee_id": {
+          "description": "Requesting employee",
+          "unit": null
+        },
+        "leave_type": {
+          "description": "vacation, sick, or parental",
+          "unit": null
+        },
+        "start_date": {
+          "description": "First day of leave",
+          "unit": null
+        },
+        "days": {
+          "description": "Working days requested",
+          "unit": "days"
+        },
+        "status": {
+          "description": "approved, denied, or pending",
+          "unit": null
+        }
+      }
+    }
+  }
+}

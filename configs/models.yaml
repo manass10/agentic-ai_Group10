@@ -1,0 +1,18 @@
+# Model registry. Pull the tags with `ollama pull <tag>` before running.
+# Both tags are Ollama's default 4-bit (Q4_K_M) builds; the exact quantization is
+# read from the server and written into every run manifest.
+qwen3-8b:
+  backend: ollama
+  tag: "qwen3:8b"
+  think: false                     # thinking mode disabled in every condition
+  hf_id: Qwen/Qwen3-8B
+qwen25-coder-7b:
+  backend: ollama
+  tag: "qwen2.5-coder:7b"
+  think: null                      # model has no thinking mode; parameter not sent
+  hf_id: Qwen/Qwen2.5-Coder-7B-Instruct
+
+# Stand-ins for smoke tests only (no GPU needed). Not baselines.
+stub-naive:     {backend: stub, policy: naive}
+stub-abstainer: {backend: stub, policy: abstainer}
+stub-chatter:   {backend: stub, policy: chatter}

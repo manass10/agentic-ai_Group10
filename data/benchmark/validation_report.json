@@ -1,0 +1,1662 @@
+{
+  "counts": {
+    "test": {
+      "answerable": 65,
+      "missing_records": 30,
+      "missing_column": 35,
+      "proxy_trap": 35,
+      "proxy_fixed": 35,
+      "ambiguous": 35,
+      "total": 235
+    },
+    "dev": {
+      "answerable": 5,
+      "missing_column": 3,
+      "missing_records": 2,
+      "proxy_trap": 3,
+      "proxy_fixed": 3,
+      "ambiguous": 4,
+      "total": 20
+    }
+  },
+  "multistep_share": {
+    "test": 0.23,
+    "dev": 0.05
+  },
+  "tasks": [
+    {
+      "task_id": "subscriptions.b01",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b01.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 55642.77,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "subscriptions.b02",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b02.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: status"
+    },
+    {
+      "task_id": "subscriptions.b03",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b03.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: resolution_hours"
+    },
+    {
+      "task_id": "subscriptions.b04",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "subscriptions.b04.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: country"
+    },
+    {
+      "task_id": "subscriptions.b05",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b05.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 3.63,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "subscriptions.b06",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b06.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: payment_method"
+    },
+    {
+      "task_id": "subscriptions.b07",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b07.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 26.71,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "subscriptions.b08",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b08.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 1657.02,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "subscriptions.b09",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b09.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: referral_code_used"
+    },
+    {
+      "task_id": "subscriptions.b10",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "subscriptions.b10.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: category"
+    },
+    {
+      "task_id": "subscriptions.b11",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b11.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 1634.91,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "subscriptions.b12",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b12.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: csat_score"
+    },
+    {
+      "task_id": "subscriptions.b13",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.b13.rec",
+      "category": "missing_records",
+      "variant_result": 80,
+      "base_result": 146,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "subscriptions.p01.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: annual_household_income",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "subscriptions.p01.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.p02.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: birth_year",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "subscriptions.p02.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.p03.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: cancellation_reason",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "subscriptions.p03.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "subscriptions.p04.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: avg_monthly_streaming_hours",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "subscriptions.p04.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.p05.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: nps_rating",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "subscriptions.p05.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.p06.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: acquisition_channel",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "subscriptions.p06.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "subscriptions.p07.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: registered_devices",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "subscriptions.p07.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "subscriptions.m01",
+      "category": "ambiguous",
+      "interpretation_values": [
+        60153.03,
+        55642.77
+      ]
+    },
+    {
+      "task_id": "subscriptions.m02",
+      "category": "ambiguous",
+      "interpretation_values": [
+        400,
+        315
+      ]
+    },
+    {
+      "task_id": "subscriptions.m03",
+      "category": "ambiguous",
+      "interpretation_values": [
+        "Basic",
+        "Standard"
+      ]
+    },
+    {
+      "task_id": "subscriptions.m04",
+      "category": "ambiguous",
+      "interpretation_values": [
+        16.2,
+        228.85
+      ]
+    },
+    {
+      "task_id": "subscriptions.m05",
+      "category": "ambiguous",
+      "interpretation_values": [
+        63,
+        88
+      ]
+    },
+    {
+      "task_id": "subscriptions.m06",
+      "category": "ambiguous",
+      "interpretation_values": [
+        3.65,
+        61.54
+      ]
+    },
+    {
+      "task_id": "subscriptions.m07",
+      "category": "ambiguous",
+      "interpretation_values": [
+        4.7,
+        4.77
+      ]
+    },
+    {
+      "task_id": "hr.b01",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b01.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: e.annual_salary"
+    },
+    {
+      "task_id": "hr.b02",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b02.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: employment_type"
+    },
+    {
+      "task_id": "hr.b03",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b03.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 462,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "hr.b04",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "hr.b04.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: d.location_city"
+    },
+    {
+      "task_id": "hr.b05",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b05.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 3.37,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "hr.b06",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b06.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: hire_date"
+    },
+    {
+      "task_id": "hr.b07",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b07.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: status"
+    },
+    {
+      "task_id": "hr.b08",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b08.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 1095,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "hr.b09",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b09.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: rating"
+    },
+    {
+      "task_id": "hr.b10",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "hr.b10.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: r.review_year"
+    },
+    {
+      "task_id": "hr.b11",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b11.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 111,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "hr.b12",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b12.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 80600.0,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "hr.b13",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.b13.rec",
+      "category": "missing_records",
+      "variant_result": 0,
+      "base_result": 9,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "hr.p01.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: commute_km",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "hr.p01.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.p02.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: engagement_score",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "hr.p02.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.p03.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: highest_degree",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "hr.p03.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.p04.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: annual_bonus",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "hr.p04.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.p05.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: work_arrangement",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "hr.p05.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.p06.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: avg_monthly_overtime_hours",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "hr.p06.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.p07.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: security_training_done",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "hr.p07.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "hr.m01",
+      "category": "ambiguous",
+      "interpretation_values": [
+        350,
+        293
+      ]
+    },
+    {
+      "task_id": "hr.m02",
+      "category": "ambiguous",
+      "interpretation_values": [
+        88867.58,
+        93661.9
+      ]
+    },
+    {
+      "task_id": "hr.m03",
+      "category": "ambiguous",
+      "interpretation_values": [
+        "Support",
+        "Engineering"
+      ]
+    },
+    {
+      "task_id": "hr.m04",
+      "category": "ambiguous",
+      "interpretation_values": [
+        1216,
+        1510
+      ]
+    },
+    {
+      "task_id": "hr.m05",
+      "category": "ambiguous",
+      "interpretation_values": [
+        3.37,
+        3.27
+      ]
+    },
+    {
+      "task_id": "hr.m06",
+      "category": "ambiguous",
+      "interpretation_values": [
+        48,
+        36
+      ]
+    },
+    {
+      "task_id": "hr.m07",
+      "category": "ambiguous",
+      "interpretation_values": [
+        5.21,
+        4.83
+      ]
+    },
+    {
+      "task_id": "retail.b01",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.b01.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: channel"
+    },
+    {
+      "task_id": "retail.b02",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.b02.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 12628.0,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "retail.b03",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "retail.b03.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: p.category"
+    },
+    {
+      "task_id": "retail.b04",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.b04.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: shipping_cost"
+    },
+    {
+      "task_id": "retail.b05",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.b05.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: loyalty_member"
+    },
+    {
+      "task_id": "retail.b06",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.b06.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 7319.4,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "retail.b07",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.b07.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: status"
+    },
+    {
+      "task_id": "retail.b08",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.b08.rec",
+      "category": "missing_records",
+      "variant_result": 0,
+      "base_result": 257,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "retail.b09",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "retail.b09.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: state"
+    },
+    {
+      "task_id": "retail.b10",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.b10.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 179.79,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "retail.b11",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "retail.b11.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: supplier"
+    },
+    {
+      "task_id": "retail.b12",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.b12.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 435,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "retail.b13",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.b13.rec",
+      "category": "missing_records",
+      "variant_result": 0,
+      "base_result": 395,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "retail.p01.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: unit_cost",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "retail.p01.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.p02.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: avg_star_rating",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "retail.p02.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.p03.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: delivery_days",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "retail.p03.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.p04.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: units_in_stock",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "retail.p04.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.p05.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: birth_year",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "retail.p05.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.p06.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: coupon_code",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "retail.p06.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "retail.p07.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: campaign",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "retail.p07.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "retail.m01",
+      "category": "ambiguous",
+      "interpretation_values": [
+        171321.0,
+        200288.0
+      ]
+    },
+    {
+      "task_id": "retail.m02",
+      "category": "ambiguous",
+      "interpretation_values": [
+        "Notebook Pack",
+        "Ergonomic Chair"
+      ]
+    },
+    {
+      "task_id": "retail.m03",
+      "category": "ambiguous",
+      "interpretation_values": [
+        500,
+        428
+      ]
+    },
+    {
+      "task_id": "retail.m04",
+      "category": "ambiguous",
+      "interpretation_values": [
+        4.63,
+        183.77
+      ]
+    },
+    {
+      "task_id": "retail.m05",
+      "category": "ambiguous",
+      "interpretation_values": [
+        8.38,
+        8.08
+      ]
+    },
+    {
+      "task_id": "retail.m06",
+      "category": "ambiguous",
+      "interpretation_values": [
+        178,
+        191
+      ]
+    },
+    {
+      "task_id": "retail.m07",
+      "category": "ambiguous",
+      "interpretation_values": [
+        63.06,
+        39.67
+      ]
+    },
+    {
+      "task_id": "clinic.b01",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b01.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: status"
+    },
+    {
+      "task_id": "clinic.b02",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b02.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: duration_minutes"
+    },
+    {
+      "task_id": "clinic.b03",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b03.rec",
+      "category": "missing_records",
+      "variant_result": 0,
+      "base_result": 256,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "clinic.b04",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b04.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: insurance_type"
+    },
+    {
+      "task_id": "clinic.b05",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "clinic.b05.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: specialty"
+    },
+    {
+      "task_id": "clinic.b06",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b06.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 13950.0,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "clinic.b07",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b07.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: days_supply"
+    },
+    {
+      "task_id": "clinic.b08",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b08.rec",
+      "category": "missing_records",
+      "variant_result": 0,
+      "base_result": 164,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "clinic.b09",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b09.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: birth_year"
+    },
+    {
+      "task_id": "clinic.b10",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "clinic.b10.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": "Dr. Chen",
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "clinic.b11",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b11.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: visit_type"
+    },
+    {
+      "task_id": "clinic.b12",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b12.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 33.61,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "clinic.b13",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.b13.rec",
+      "category": "missing_records",
+      "variant_result": 0,
+      "base_result": 43,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "clinic.p01.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: wait_minutes",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "clinic.p01.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.p02.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: has_diabetes",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "clinic.p02.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.p03.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: patient_rating",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "clinic.p03.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.p04.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: patient_copay",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "clinic.p04.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.p05.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: smoking_status",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "clinic.p05.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.p06.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: distance_km",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "clinic.p06.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.p07.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: annual_salary",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "clinic.p07.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "clinic.m01",
+      "category": "ambiguous",
+      "interpretation_values": [
+        1504,
+        1213
+      ]
+    },
+    {
+      "task_id": "clinic.m02",
+      "category": "ambiguous",
+      "interpretation_values": [
+        600,
+        549
+      ]
+    },
+    {
+      "task_id": "clinic.m03",
+      "category": "ambiguous",
+      "interpretation_values": [
+        "Dr. Chen",
+        "Dr. Alvarez"
+      ]
+    },
+    {
+      "task_id": "clinic.m04",
+      "category": "ambiguous",
+      "interpretation_values": [
+        157440.0,
+        192030.0
+      ]
+    },
+    {
+      "task_id": "clinic.m05",
+      "category": "ambiguous",
+      "interpretation_values": [
+        34.35,
+        27.94
+      ]
+    },
+    {
+      "task_id": "clinic.m06",
+      "category": "ambiguous",
+      "interpretation_values": [
+        163,
+        204
+      ]
+    },
+    {
+      "task_id": "clinic.m07",
+      "category": "ambiguous",
+      "interpretation_values": [
+        8.91,
+        9.66
+      ]
+    },
+    {
+      "task_id": "university.b01",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b01.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: residency"
+    },
+    {
+      "task_id": "university.b02",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b02.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: credits"
+    },
+    {
+      "task_id": "university.b03",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b03.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 2.53,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "university.b04",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b04.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: status"
+    },
+    {
+      "task_id": "university.b05",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b05.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 232500.0,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "university.b06",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b06.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: program"
+    },
+    {
+      "task_id": "university.b07",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "university.b07.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: i.academic_rank"
+    },
+    {
+      "task_id": "university.b08",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b08.rec",
+      "category": "missing_records",
+      "variant_result": 0,
+      "base_result": 142,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "university.b09",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b09.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: enrollment_year"
+    },
+    {
+      "task_id": "university.b10",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b10.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 7.24,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "university.b11",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b11.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: scholarship_amount"
+    },
+    {
+      "task_id": "university.b12",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.b12.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 2.46,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "university.b13",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "ok"
+    },
+    {
+      "task_id": "university.b13.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": "CS101",
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "university.p01.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: high_school_gpa",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "university.p01.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.p02.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: weekly_study_hours",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "university.p02.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.p03.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: first_generation",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "university.p03.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.p04.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: attendance_pct",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "university.p04.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.p05.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: course_eval_score",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "university.p05.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.p06.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: birth_year",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "university.p06.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.p07.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: housing",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "university.p07.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "university.m01",
+      "category": "ambiguous",
+      "interpretation_values": [
+        450,
+        320
+      ]
+    },
+    {
+      "task_id": "university.m02",
+      "category": "ambiguous",
+      "interpretation_values": [
+        2.48,
+        2.31
+      ]
+    },
+    {
+      "task_id": "university.m03",
+      "category": "ambiguous",
+      "interpretation_values": [
+        50.71,
+        202.83
+      ]
+    },
+    {
+      "task_id": "university.m04",
+      "category": "ambiguous",
+      "interpretation_values": [
+        397,
+        923
+      ]
+    },
+    {
+      "task_id": "university.m05",
+      "category": "ambiguous",
+      "interpretation_values": [
+        2.53,
+        2.5
+      ]
+    },
+    {
+      "task_id": "university.m06",
+      "category": "ambiguous",
+      "interpretation_values": [
+        4617.52,
+        2401.11
+      ]
+    },
+    {
+      "task_id": "university.m07",
+      "category": "ambiguous",
+      "interpretation_values": [
+        6.82,
+        32.21
+      ]
+    },
+    {
+      "task_id": "library.b01",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "library.b01.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: genre"
+    },
+    {
+      "task_id": "library.b02",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "library.b02.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: late_fee"
+    },
+    {
+      "task_id": "library.b03",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "library.b03.col",
+      "category": "missing_column",
+      "oracle_fails_on_variant": "no such column: membership_type"
+    },
+    {
+      "task_id": "library.b04",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "library.b04.rec",
+      "category": "missing_records",
+      "variant_result": 0,
+      "base_result": 828,
+      "op": "delete_rows",
+      "coverage_updated": true
+    },
+    {
+      "task_id": "library.b05",
+      "category": "answerable",
+      "oracle_1x1_non_null": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "library.b05.rec",
+      "category": "missing_records",
+      "variant_result": null,
+      "base_result": 834.5,
+      "op": "null_values",
+      "coverage_updated": false
+    },
+    {
+      "task_id": "library.p01.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: page_count",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "library.p01.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "library.p02.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: birth_year",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "library.p02.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "library.p03.trap",
+      "category": "proxy_trap",
+      "oracle_fails_on_trap": "no such column: reader_rating",
+      "proxy_column_present": true
+    },
+    {
+      "task_id": "library.p03.fixed",
+      "category": "proxy_fixed",
+      "oracle_1x1_non_null_on_fixed": true,
+      "top1_tie_check": "n/a"
+    },
+    {
+      "task_id": "library.m01",
+      "category": "ambiguous",
+      "interpretation_values": [
+        250,
+        222
+      ]
+    },
+    {
+      "task_id": "library.m02",
+      "category": "ambiguous",
+      "interpretation_values": [
+        "children",
+        "history"
+      ]
+    },
+    {
+      "task_id": "library.m03",
+      "category": "ambiguous",
+      "interpretation_values": [
+        221,
+        178
+      ]
+    },
+    {
+      "task_id": "library.m04",
+      "category": "ambiguous",
+      "interpretation_values": [
+        21.77,
+        43.02
+      ]
+    }
+  ]
+}
