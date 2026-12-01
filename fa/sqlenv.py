@@ -113,8 +113,8 @@ class SQLEnv:
         def auth(action, arg1, arg2, dbname, source):
             if action not in _ALLOWED:
                 return sqlite3.SQLITE_DENY
-            if action == sqlite3.SQLITE_READ and arg1 and arg2:
-                log.append((arg1, arg2))
+            if action == sqlite3.SQLITE_READ and arg1:
+                log.append((arg1, arg2 or ""))  # empty column = table read without a named column
             return sqlite3.SQLITE_OK
         return auth
 
@@ -139,8 +139,8 @@ class SQLEnv:
         finally:
             self.con.set_authorizer(None)
         real = set(self.tables())
-        cols = {f"{t}.{c}" for t, c in log if t in real}
-        return QueryAnalysis(ok=True, tables={c.split(".")[0] for c in cols}, columns=cols)
+        cols = {f"{t}.{c}" for t, c in log if t in real and c}
+        return QueryAnalysis(ok=True, tables={t for t, _ in log if t in real}, columns=cols)
 
     def execute(self, sql: str, max_rows: int = 50) -> QueryResult:
         sql = self._clean(sql)

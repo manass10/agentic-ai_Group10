@@ -39,6 +39,7 @@ def summarize(events: list[dict]) -> dict:
         "n_sql_errors": sum(1 for e in tool_calls if e.get("tool") == "run_sql" and e.get("sql_ok") is False),
         "n_nudges": sum(1 for e in events if e["type"] == "nudge"),
         "n_malformed_tool_calls": sum(len(e.get("malformed") or []) for e in llm_agent),
+        "n_text_tool_calls": sum(e.get("text_tool_calls", 0) for e in llm_agent),
         "n_reviews": len(reviews),
         "review_verdicts": [r["passed"] for r in reviews],
         "tokens": tok,

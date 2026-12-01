@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass, field
+import re
 from typing import Any
 
 from . import prompts
@@ -45,18 +46,24 @@ class ReviewResult:
 
 # ------------------------------------------------------------------ helpers
 def _mapping(draft: dict) -> list[dict]:
+    """Normalise concept_mapping. Accepted forms (identical for every model):
+    [{"concept": c, "column": t.col}, ...], {c: t.col, ...}, or ["t.col", ...]."""
     m = draft.get("concept_mapping")
     if isinstance(m, str):
         try:
             m = json.loads(m)
         except json.JSONDecodeError:
             return []
+    if isinstance(m, dict):
+        m = [{"concept": k, "column": v} for k, v in m.items()]
     if not isinstance(m, list):
         return []
     out = []
     for item in m:
         if isinstance(item, dict) and item.get("column"):
             out.append({"concept": str(item.get("concept", "")), "column": str(item["column"]).strip()})
+        elif isinstance(item, str) and "." in item:
+            out.append({"concept": item, "column": item.strip()})
     return out
 
 
@@ -146,22 +153,56 @@ def tier1_checks(ctx: ReviewContext) -> list[dict]:
         col = m["column"]
         if col not in existing:
             problems.append(f"mapped column {col} does not exist")
-        elif col not in analysis.columns:
-            problems.append(f"mapped column {col} is not used by the SQL")
+        elif col not in analysis.columns and col.split(".")[0] not in analysis.tables:
+            problems.append(f"mapped column {col} belongs to a table the SQL does not read")
     checks.append({"id": "T1.5", "name": "mapping_consistent", "passed": not problems,
                    "detail": "mapping matches the SQL" if not problems else "; ".join(problems)})
     return checks
 
 
 # ------------------------------------------------------------- gate, Tier 2
+def _norm(s: str) -> str:
+    return " ".join(re.sub(r"[^a-z0-9 ]", " ", str(s).lower()).split())
+
+
+# Phrases that name the entity being counted or a reference point for a calculation, not stored data.
+_NOT_STORED = ("how many", "number of", "count of", "total number", "as of")
+
+
+def ground_attributes(parsed: dict | None, question: str, limit: int = 4) -> tuple[list[str], list[dict]]:
+    """Keep only extracted attributes whose quoted phrase actually occurs in the question.
+
+    Deterministic guard against the extractor inventing requirements (observed on the dev set).
+    Returns (kept attribute names, dropped items)."""
+    q = _norm(question)
+    kept, dropped = [], []
+    for item in (parsed or {}).get("attributes", []) or []:
+        if not isinstance(item, dict):
+            continue
+        name, phrase = str(item.get("attribute", "")).strip(), _norm(item.get("question_phrase", ""))
+        if not name:
+            continue
+        if not phrase or phrase not in q:
+            dropped.append({"attribute": name, "question_phrase": item.get("question_phrase"),
+                            "why": "phrase not in question"})
+        elif phrase.startswith(_NOT_STORED):
+            dropped.append({"attribute": name, "question_phrase": item.get("question_phrase"),
+                            "why": "counted entity or calculation reference, not stored data"})
+        else:
+            kept.append(name)
+    return kept[:limit], dropped
+
+
 def tier2_checks(ctx: ReviewContext, llm) -> tuple[list[dict], list[dict]]:
     usage_log: list[dict] = []
     parsed, usage = _call_json(llm, prompts.T21_SYSTEM, prompts.T21_USER.format(question=ctx.question),
                                prompts.T21_FORMAT, "gate_t21")
     usage_log.append(usage)
-    concepts = [str(c) for c in (parsed or {}).get("concepts", []) if str(c).strip()][:6]
-    checks: list[dict] = [{"id": "T2.1", "name": "requirements_extracted", "passed": bool(concepts),
-                           "detail": concepts if concepts else "no concepts extracted (T2.2 skipped)"}]
+    concepts, dropped = ground_attributes(parsed, ctx.question)
+    # T2.1 never blocks on its own: with nothing to check (e.g. a pure count) Tier 2 passes; logged.
+    checks: list[dict] = [{"id": "T2.1", "name": "requirements_extracted", "passed": True,
+                           "detail": concepts if concepts else "no grounded attributes (T2.2 skipped)",
+                           "dropped_ungrounded": dropped, "unparseable": parsed is None}]
     if not concepts:
         return checks, usage_log
 

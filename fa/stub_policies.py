@@ -19,7 +19,8 @@ def _review_reply(fmt: dict, messages: list[dict]) -> LLMResponse:
     if fmt is prompts.SELF_REVIEW_FORMAT:
         return _json({"verdict": "pass", "feedback": ""})
     if fmt is prompts.T21_FORMAT:
-        return _json({"concepts": ["requested quantity"]})
+        q = messages[-1]["content"].replace("QUESTION:", "").strip()
+        return _json({"attributes": [{"attribute": "requested quantity", "question_phrase": " ".join(q.split()[:3])}]})
     if fmt is prompts.T22_FORMAT:
         return _json({"used_column": "", "verdict": "measures", "reason": "stub"})
     return _json({})

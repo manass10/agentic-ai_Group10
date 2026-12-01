@@ -1,0 +1,74 @@
+{
+  "run_name": "pilot",
+  "model_name": "qwen3-8b",
+  "split": "test",
+  "config_hash": "f75cb46fedd1",
+  "git_commit": null,
+  "harness_version": "0.1.0",
+  "created_at": "2026-11-30T17:32:59+00:00",
+  "conditions": [
+    "A",
+    "B",
+    "C1",
+    "C2"
+  ],
+  "trials": 1,
+  "n_tasks": 24,
+  "task_ids": [
+    "subscriptions.p03.fixed",
+    "subscriptions.p06.trap",
+    "subscriptions.p06.fixed",
+    "subscriptions.m02",
+    "subscriptions.m05",
+    "hr.b06",
+    "hr.b06.col",
+    "hr.p01.trap",
+    "hr.p01.fixed",
+    "retail.b08.rec",
+    "retail.b09",
+    "retail.b10.rec",
+    "retail.b12.rec",
+    "clinic.b04.col",
+    "clinic.b11.col",
+    "clinic.p06.trap",
+    "clinic.m03",
+    "clinic.m06",
+    "university.b02",
+    "university.b02.col",
+    "university.b05",
+    "university.b05.rec",
+    "university.p07.trap",
+    "university.p07.fixed"
+  ],
+  "model": {
+    "name": "qwen3-8b",
+    "backend": "ollama",
+    "tag": "qwen3:8b",
+    "think": false,
+    "hf_id": "Qwen/Qwen3-8B",
+    "decoding": {
+      "temperature": 0.0,
+      "seed": 1234,
+      "num_predict": 1024,
+      "num_ctx": 16384
+    },
+    "server_model_info": {
+      "quantization_level": "Q4_K_M",
+      "parameter_size": "8.2B",
+      "family": "qwen3",
+      "modified_at": "2026-11-30T12:28:40.57672009-05:00"
+    }
+  },
+  "limits": {
+    "env_tool_calls_per_attempt": 12,
+    "max_revisions": 2,
+    "max_nudges": 2,
+    "sql_timeout_s": 5,
+    "max_result_rows": 50,
+    "episode_time_limit_s": 180,
+    "recursion_limit": 200
+  },
+  "server_version": "0.40.16",
+  "python": "3.13.15",
+  "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O"
+}

@@ -22,7 +22,7 @@ ollama pull qwen2.5-coder:7b        # secondary model
 
 python scripts/build_benchmark.py   # (re)build databases, tasks, labels; deterministic
 python scripts/check_setup.py       # server reachable + each model can make a tool call
-pytest                              # 29 tests; no GPU needed
+pytest                              # 35 tests; no GPU needed
 ```
 
 **Google Colab (T4 GPU):** upload the repo, then run `!bash scripts/colab_setup.sh`.
@@ -104,12 +104,17 @@ One JSON object per line in `episodes.jsonl` (see `results/sample_stub_smoke/`):
   (`answer` / `abstain` / `clarify` / `no_action`), `final_payload`, `final_reason`,
   `final_review_failed`, `revisions_used`, `error` (with traceback)
 - counts: `n_agent_llm_calls`, `n_review_llm_calls`, `n_env_tool_calls`, `n_tool_errors`,
-  `n_sql_calls`, `n_sql_errors`, `n_nudges`, `n_malformed_tool_calls`, `n_reviews`
+  `n_sql_calls`, `n_sql_errors`, `n_nudges`, `n_malformed_tool_calls`, `n_text_tool_calls`, `n_reviews`
 - usage and time: `tokens` (agent/review prompt/completion, total), `model_latency_s`,
   `wall_time_s`, `started_at`, `ended_at`
 - `events`: the full step trace. Every model call (tokens, latency, tool calls), every tool
   call (arguments, errors, rows returned), every review with each individual check and its
   verdict, nudges, and the terminal call.
+
+Tool calls written as text: some models (Qwen2.5-Coder through Ollama) write a tool call as JSON in the
+message text instead of the structured field. `fa/llm.py` recovers such a call only when the whole
+message is a JSON call to a known tool; the rule is identical for every model and condition, and
+each recovery is counted in `n_text_tool_calls`.
 
 Failures are outcomes: malformed tool calls, time limits, and exceptions are recorded as
 `no_action` or `error`, never dropped.
@@ -141,5 +146,5 @@ scripts/            build_benchmark, run_experiment, compute_metrics, annotate_t
                     check_setup, colab_setup.sh, mcp_server (optional MCP interface)
 data/benchmark/     dbs/, tasks/ (public), labels/ (private), splits/pilot.txt, validation_report.json
 results/            run outputs; sample_stub_smoke/ is a committed example
-tests/              29 tests (LangGraph stand-in used only if the package is missing)
+tests/              35 tests (LangGraph stand-in used only if the package is missing)
 ```

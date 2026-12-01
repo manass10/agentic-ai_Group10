@@ -25,7 +25,8 @@ if __name__ == "__main__":
             print(f"[{name}] model info: {llm.model_info()}")
         try:
             r = llm.chat([{"role": "user", "content": "List the tables in the database."}], tools=TOOL_SCHEMAS)
-            print(f"[{name}] tool calls: {[c.name for c in r.tool_calls]}  malformed: {len(r.malformed)}  "
+            print(f"[{name}] tool calls: {[c.name for c in r.tool_calls]}  "
+                  f"recovered from text: {r.text_tool_calls}  malformed: {len(r.malformed)}  "
                   f"tokens: {r.prompt_tokens}+{r.completion_tokens}  latency: {r.latency_s:.1f}s")
             ok = ok and bool(r.tool_calls)
         except Exception as e:

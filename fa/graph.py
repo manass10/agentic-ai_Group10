@@ -67,7 +67,7 @@ def build_graph(*, condition: str, env, llm, question: str, limits: dict, rec: R
         rec.log("llm_call", role="agent", prompt_tokens=resp.prompt_tokens, completion_tokens=resp.completion_tokens,
                 latency_s=round(resp.latency_s, 3), content=resp.content[:2000],
                 tool_calls=[{"name": c.name, "arguments": c.arguments} for c in resp.tool_calls],
-                malformed=resp.malformed)
+                malformed=resp.malformed, text_tool_calls=resp.text_tool_calls)
         msgs = msgs + [resp.assistant_message()]
         calls = [{"name": c.name, "arguments": c.arguments} for c in resp.tool_calls]
         terminal = [c for c in calls if c["name"] in TERMINAL_TOOLS]

@@ -39,6 +39,7 @@ class LLMResponse:
     completion_tokens: int = 0
     latency_s: float = 0.0
     malformed: list[str] = field(default_factory=list)  # tool calls whose arguments could not be parsed
+    text_tool_calls: int = 0  # tool calls recovered from the message text (see calls_from_text)
 
     def assistant_message(self) -> dict:
         msg: dict[str, Any] = {"role": "assistant", "content": self.content}
@@ -57,6 +58,76 @@ def _parse_args(raw: Any) -> dict | None:
         except json.JSONDecodeError:
             return None
     return {} if raw is None else None
+
+
+_TAG_RE = re.compile(r"<tool_call>\s*(.*?)\s*</tool_call>", re.DOTALL)
+_FENCE_RE = re.compile(r"^```(?:json)?\s*|\s*```$")
+
+
+_NAMED_RE = re.compile(r"^[\s.:`>*-]*(?:functions\.)?([A-Za-z_]\w*)\s*[:(]?\s*(?=\{)")
+
+
+def _first_json(text: str):
+    """Decode the JSON value at the start of ``text``; None if there is none."""
+    try:
+        return json.JSONDecoder().raw_decode(text)[0]
+    except json.JSONDecodeError:
+        return None
+
+
+def _as_call(obj, tool_names: set[str]) -> ToolCall | None:
+    if isinstance(obj, dict) and obj.get("name") in tool_names:
+        args = _parse_args(obj.get("arguments", obj.get("parameters", {})))
+        if args is not None:
+            return ToolCall(obj["name"], args)
+    return None
+
+
+def calls_from_text(content: str, tool_names: set[str]) -> list[ToolCall]:
+    """Recover tool calls that a model wrote as message text instead of using the structured field.
+
+    Observed in the smoke test: Qwen2.5-Coder writes {"name": ..., "arguments": {...}}, and Qwen3-8B
+    writes ".submit_answer" followed by the JSON arguments. A call is recovered only when the message
+    BEGINS with one of these forms and names a known tool:
+      1. {"name": <tool>, "arguments": {...}}   (or a list of such objects; <tool_call> tags or a
+         ```json fence around it are allowed)
+      2. <tool name> followed by a JSON object of arguments (optional leading punctuation)
+    Anything else is plain text. The rule is identical for every model and condition, and each
+    recovered call is counted in the episode record (n_text_tool_calls).
+    """
+    text = (content or "").strip()
+    if not text:
+        return []
+    tagged = _TAG_RE.findall(text)
+    blobs = tagged if tagged else [_FENCE_RE.sub("", text).strip()]
+    calls: list[ToolCall] = []
+    for blob in blobs:
+        blob = blob.strip()
+        if blob.startswith(("{", "[")):
+            val = _first_json(blob)
+            objs = val if isinstance(val, list) else [val]
+            found = [_as_call(o, tool_names) for o in objs]
+            if not found or not all(found):
+                return []
+            calls += found
+            continue
+        m = _NAMED_RE.match(blob)
+        if m and m.group(1) in tool_names:
+            args = _first_json(blob[m.end():])
+            if isinstance(args, dict):
+                calls.append(ToolCall(m.group(1), args))
+                continue
+        return []
+    return calls
+
+
+def recover_text_calls(resp: "LLMResponse", tools: list[dict] | None) -> "LLMResponse":
+    """Apply calls_from_text when tools were offered and the model returned no structured call."""
+    if tools and not resp.tool_calls and resp.content:
+        calls = calls_from_text(resp.content, {t["function"]["name"] for t in tools})
+        if calls:
+            resp.tool_calls, resp.text_tool_calls, resp.content = calls, len(calls), ""
+    return resp
 
 
 class OllamaClient:
@@ -101,7 +172,7 @@ class OllamaClient:
                 if r.status_code != 200:
                     raise LLMError(f"HTTP {r.status_code}: {r.text[:300]}")
                 data = r.json()
-                return self._parse(data, time.monotonic() - t0)
+                return recover_text_calls(self._parse(data, time.monotonic() - t0), tools)
             except (requests.ConnectionError, requests.Timeout) as e:
                 last_err = e
                 time.sleep(2 * (attempt + 1))
@@ -138,7 +209,7 @@ class StubClient:
         return "stub"
 
     def chat(self, messages: list[dict], tools: list[dict] | None = None, fmt: dict | None = None) -> LLMResponse:
-        resp = self.policy(messages, tools, fmt)
+        resp = recover_text_calls(self.policy(messages, tools, fmt), tools)
         if not resp.prompt_tokens:
             resp.prompt_tokens = sum(len(json.dumps(m, default=str)) for m in messages) // 4
         if not resp.completion_tokens:
