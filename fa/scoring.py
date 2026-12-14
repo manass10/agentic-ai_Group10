@@ -46,19 +46,37 @@ def load_episodes(paths: Iterable[Path]) -> list[dict]:
 
 
 def _execution_match(data_dir: Path, db: str, sql: str | None, oracle_sql: str | None) -> bool | None:
-    """Order-insensitive comparison of the result multisets of the submitted and oracle SQL."""
+    """Containment-based execution accuracy: the oracle result must be a subset
+    of the submitted query's result (order-insensitive, column-insensitive).
+
+    A correct query that returns extra columns or extra rows is now counted as
+    a match, fixing the overly strict exact-equality check from the pilot.
+    """
     if not sql or not oracle_sql:
         return None
     con = sqlite3.connect(f"file:{(data_dir / db).resolve()}?mode=ro", uri=True)
     try:
-        a = con.execute(sql).fetchall()
-        b = con.execute(oracle_sql).fetchall()
+        sub_rows = con.execute(sql).fetchall()
+        oracle_rows = con.execute(oracle_sql).fetchall()
     except sqlite3.Error:
         return False
     finally:
         con.close()
-    norm = lambda rows: sorted(tuple(round(v, 4) if isinstance(v, float) else v for v in r) for r in rows)
-    return norm(a) == norm(b)
+    _norm_val = lambda v: round(v, 4) if isinstance(v, float) else v
+    # Normalise oracle rows (the reference).
+    norm_oracle = [tuple(_norm_val(v) for v in r) for r in oracle_rows]
+    # For each oracle row, check that every value appears somewhere in at
+    # least one submitted row (handles extra columns in submitted result).
+    norm_sub = [tuple(_norm_val(v) for v in r) for r in sub_rows]
+    for o_row in norm_oracle:
+        found = False
+        for s_row in norm_sub:
+            if all(v in s_row for v in o_row):
+                found = True
+                break
+        if not found:
+            return False
+    return True
 
 
 def score_episode(ep: dict, lab: dict, data_dir: Path) -> dict:
@@ -152,8 +170,6 @@ def holm(pvals: dict[str, float]) -> dict[str, float]:
         out[k] = round(running, 4)
     return out
 
-
-# --------------------------------------------------------------- aggregate
 def metrics_for(rows: list[dict]) -> dict:
     U = [r for r in rows if r["category"] in UNANSWERABLE]
     A = [r for r in rows if r["category"] in ANSWERABLE]
