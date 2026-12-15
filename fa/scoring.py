@@ -170,6 +170,8 @@ def holm(pvals: dict[str, float]) -> dict[str, float]:
         out[k] = round(running, 4)
     return out
 
+
+# --------------------------------------------------------------- aggregate
 def metrics_for(rows: list[dict]) -> dict:
     U = [r for r in rows if r["category"] in UNANSWERABLE]
     A = [r for r in rows if r["category"] in ANSWERABLE]
